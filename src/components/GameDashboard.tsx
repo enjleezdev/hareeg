@@ -583,7 +583,7 @@ export default function GameDashboard() {
     <div className="container mx-auto p-4 space-y-6">
       <header className="text-center py-6 no-print">
         <div className="text-center text-sm text-muted-foreground no-print mb-2">
-          تم التصميم والتطوير بواسطة <a href="https://www.enjleez.tech/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">انجليز تكنولوجــــــي</a>
+          تم التصميم والتطوير بواسطة <a href="https://tech.enjleez.cloud/ar/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">انجليز تكنولوجــــــي</a>
         </div>
         <h1 className="text-4xl font-bold font-headline text-primary">دفتر الحريق – كوشتينة 🔥</h1>
         <p className="text-muted-foreground">ما تبقى كيشة وما تلعب طوف</p>
